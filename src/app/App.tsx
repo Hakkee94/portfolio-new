@@ -19,12 +19,12 @@ import {
 
 const petProjects = [
   {
-    title: "Stolplit Store",
+    title: "LUXEHOME",
     description:
-      "Учебный интернет-магазин мебели с каталогом товаров, категориями, карточками товаров, фильтрацией и сортировкой.",
-    tags: ["React", "React Router", "JavaScript"],
-    liveUrl: "https://stolplit-store.vercel.app/",
-    githubUrl: "https://github.com/Hakkee94/stolplit-store",
+      "Учебный адаптивный сайт мебельного бренда с каталогом, подборкой товаров и современным премиальным интерфейсом.",
+    tags: ["React", "JavaScript", "CSS"],
+    liveUrl: "https://luxehome-chi.vercel.app/",
+    githubUrl: "https://github.com/Hakkee94/luxehome",
   },
   {
     title: "SaaS Dashboard",
