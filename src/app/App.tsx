@@ -23,7 +23,7 @@ const petProjects = [
     description:
       "Учебный адаптивный сайт мебельного бренда с каталогом, подборкой товаров и современным премиальным интерфейсом.",
     tags: ["React", "JavaScript", "CSS"],
-    liveUrl: "https://luxehome-chi.vercel.app/",
+    liveUrl: "https://hakkee94.github.io/luxehome/",
     githubUrl: "https://github.com/Hakkee94/luxehome",
   },
   {
@@ -31,7 +31,7 @@ const petProjects = [
     description:
       "Учебный интерфейс SaaS-приложения для управления задачами и продуктивностью с dashboard, аналитикой и несколькими страницами.",
     tags: ["React", "TypeScript", "React Router"],
-    liveUrl: "https://saas-dashboard-five-sand.vercel.app/",
+    liveUrl: "https://hakkee94.github.io/saas-dashboard/",
     githubUrl: "https://github.com/Hakkee94/saas-dashboard",
   },
 ];
