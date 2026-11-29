@@ -39,7 +39,7 @@ const petProjects = [
     description:
       "Полный RAG-конвейер своими руками, без LangChain и готовых векторных БД: чанкование с перекрытием, эмбеддинги, векторный поиск, стриминг ответов со ссылками на источники. 39 тестов и CI на каждый коммит.",
     tags: ["Next.js 16", "React 19", "TypeScript", "RAG", "SSE"],
-    liveUrl: "https://github.com/Hakkee94/rag-chat/blob/main/docs/demo.mp4",
+    liveUrl: "https://hakkee94.github.io/portfolio-new/demo.mp4",
     githubUrl: "https://github.com/Hakkee94/rag-chat",
   },
   {
