@@ -34,6 +34,30 @@ const petProjects = [
     liveUrl: "https://hakkee94.github.io/saas-dashboard/",
     githubUrl: "https://github.com/Hakkee94/saas-dashboard",
   },
+  {
+    title: "rag-chat — RAG-чат",
+    description:
+      "Полный RAG-конвейер своими руками, без LangChain и готовых векторных БД: чанкование с перекрытием, эмбеддинги, векторный поиск, стриминг ответов со ссылками на источники. 39 тестов и CI на каждый коммит.",
+    tags: ["Next.js 16", "React 19", "TypeScript", "RAG", "SSE"],
+    liveUrl: "https://github.com/Hakkee94/rag-chat/blob/main/docs/demo.webm",
+    githubUrl: "https://github.com/Hakkee94/rag-chat",
+  },
+  {
+    title: "rag-mcp — MCP-сервер",
+    description:
+      "База знаний rag-chat как инструмент для MCP-клиентов (Claude Desktop, ZCode). Подключён к ZCode и используется в реальной работе.",
+    tags: ["TypeScript", "MCP", "Ollama"],
+    liveUrl: "https://github.com/Hakkee94/rag-mcp",
+    githubUrl: "https://github.com/Hakkee94/rag-mcp",
+  },
+  {
+    title: "rag-agent — Python-агент",
+    description:
+      "Python-агент с вызовом инструментов над той же базой знаний: цикл агента на OpenAI-совместимом API, FastAPI со SSE, LLMOps-слой — кэш эмбеддингов, структурные логи, retrieval-eval. 91 тест.",
+    tags: ["Python 3.12", "FastAPI", "Agents", "LLMOps"],
+    liveUrl: "https://github.com/Hakkee94/rag-agent",
+    githubUrl: "https://github.com/Hakkee94/rag-agent",
+  },
 ];
 
 const markets = [
