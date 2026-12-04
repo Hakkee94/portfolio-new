@@ -37,7 +37,7 @@ const petProjects = [
   {
     title: "rag-chat — RAG-чат",
     description:
-      "Полный RAG-конвейер своими руками, без LangChain и готовых векторных БД: чанкование с перекрытием, эмбеддинги, векторный поиск, стриминг ответов со ссылками на источники. 39 тестов и CI на каждый коммит.",
+      "Полный RAG-конвейер своими руками, без LangChain и готовых векторных БД: чанкование с перекрытием, эмбеддинги, векторный поиск, стриминг ответов со ссылками на источники. 54 теста и CI на каждый коммит.",
     tags: ["Next.js 16", "React 19", "TypeScript", "RAG", "SSE"],
     liveUrl: "https://hakkee94.github.io/portfolio-new/demo.mp4",
     githubUrl: "https://github.com/Hakkee94/rag-chat",
@@ -57,6 +57,14 @@ const petProjects = [
     tags: ["Python 3.12", "FastAPI", "Agents", "LLMOps"],
     liveUrl: "https://github.com/Hakkee94/rag-agent",
     githubUrl: "https://github.com/Hakkee94/rag-agent",
+  },
+  {
+    title: "AI Flashcards — карточки из конспекта",
+    description:
+      "Вставляешь конспект — модель составляет флеш-карточки «вопрос → ответ». Дальше занятие: переворот карточки, оценки с клавиатуры, итоги и повтор только сложного. Надёжный разбор ответа модели, понятные ошибки, светлая и тёмная тема. 11 тестов.",
+    tags: ["Next.js 16", "React 19", "TypeScript", "Ollama", "Tailwind 4"],
+    liveUrl: "https://github.com/Hakkee94/ai-flashcards",
+    githubUrl: "https://github.com/Hakkee94/ai-flashcards",
   },
 ];
 
