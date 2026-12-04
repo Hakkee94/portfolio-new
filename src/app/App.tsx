@@ -19,20 +19,12 @@ import {
 
 const petProjects = [
   {
-    title: "LUXEHOME",
+    title: "telegram-chat — веб-клиент Telegram",
     description:
-      "Учебный адаптивный сайт мебельного бренда с каталогом, подборкой товаров и современным премиальным интерфейсом.",
-    tags: ["React", "JavaScript", "CSS"],
-    liveUrl: "https://hakkee94.github.io/luxehome/",
-    githubUrl: "https://github.com/Hakkee94/luxehome",
-  },
-  {
-    title: "SaaS Dashboard",
-    description:
-      "Учебный интерфейс SaaS-приложения для управления задачами и продуктивностью с dashboard, аналитикой и несколькими страницами.",
-    tags: ["React", "TypeScript", "React Router"],
-    liveUrl: "https://hakkee94.github.io/saas-dashboard/",
-    githubUrl: "https://github.com/Hakkee94/saas-dashboard",
+      "Чат в браузере в стиле Telegram: сообщения через GREEN-API, статусы доставки, AI-резюме переписки и демо-режим без регистрации. Серверный прокси с белым списком адресов, статическая версия на GitHub Pages. 24 теста и CI на каждый коммит.",
+    tags: ["React 19", "Next.js", "TypeScript", "GREEN-API", "GitHub Pages"],
+    liveUrl: "https://hakkee94.github.io/telegram-chat/",
+    githubUrl: "https://github.com/Hakkee94/telegram-chat",
   },
   {
     title: "rag-chat — RAG-чат",
@@ -65,6 +57,22 @@ const petProjects = [
     tags: ["Next.js 16", "React 19", "TypeScript", "Ollama", "Tailwind 4"],
     liveUrl: "https://github.com/Hakkee94/ai-flashcards",
     githubUrl: "https://github.com/Hakkee94/ai-flashcards",
+  },
+  {
+    title: "LUXEHOME",
+    description:
+      "Учебный адаптивный сайт мебельного бренда с каталогом, подборкой товаров и современным премиальным интерфейсом.",
+    tags: ["React", "JavaScript", "CSS"],
+    liveUrl: "https://hakkee94.github.io/luxehome/",
+    githubUrl: "https://github.com/Hakkee94/luxehome",
+  },
+  {
+    title: "SaaS Dashboard",
+    description:
+      "Учебный интерфейс SaaS-приложения для управления задачами и продуктивностью с dashboard, аналитикой и несколькими страницами.",
+    tags: ["React", "TypeScript", "React Router"],
+    liveUrl: "https://hakkee94.github.io/saas-dashboard/",
+    githubUrl: "https://github.com/Hakkee94/saas-dashboard",
   },
 ];
 
